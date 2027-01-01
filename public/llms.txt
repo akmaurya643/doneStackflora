@@ -1,0 +1,54 @@
+# STACKFLORA
+
+> STACKFLORA is an independent digital growth studio based in Lucknow, Uttar Pradesh, India. It provides web design and development, brand strategy, SEO, and performance marketing. Its portfolio includes original concept work clearly identified as concepts.
+
+## Contact
+
+- Email: stackflora3@gmail.com
+- Phone: +919236301998
+- Location: Lucknow, Uttar Pradesh, India
+
+## Public pages
+
+- [Home](https://stackflora.com/): Overview of STACKFLORA and its approach.
+- [Services](https://stackflora.com/services/): Brand strategy, web design and development, and growth marketing services.
+- [Work](https://stackflora.com/work/): Original, self-initiated design and website concepts.
+- [About](https://stackflora.com/about/): Studio background, purpose, and working approach.
+- [Team](https://stackflora.com/team/): Founder profile and the team.
+- [Insights](https://stackflora.com/insights/): Articles on websites, SEO, paid advertising, and design.
+- [Team Blog](https://stackflora.com/blog/): Updates and stories from the STACKFLORA team.
+- [Contact](https://stackflora.com/contact/): Project enquiry information.
+- [Careers](https://stackflora.com/careers/): Career areas and applications.
+- [Privacy](https://stackflora.com/privacy/): Website privacy information.
+- [Terms](https://stackflora.com/terms/): Website terms.
+
+## Service pages
+
+- [Brand Strategy & Creative Design](https://stackflora.com/services/brand-strategy-design/)
+- [Web Design & Development](https://stackflora.com/services/web-design-development/)
+- [Growth Marketing](https://stackflora.com/services/growth-marketing/)
+
+## Articles
+
+- [What Makes a Business Website Effective?](https://stackflora.com/insights/effective-business-website/)
+- [How SEO and Paid Advertising Work Together.](https://stackflora.com/insights/seo-and-paid-advertising/)
+- [Designing Landing Pages Around User Intent.](https://stackflora.com/insights/landing-pages-user-intent/)
+
+## Team blog
+
+- [Welcome to the STACKFLORA team blog.](https://stackflora.com/blog/welcome-to-the-team-blog/): Avnish Maurya, 2026-12-20
+
+## Portfolio concepts
+
+- [Forma](https://stackflora.com/work/forma/)
+- [Ever](https://stackflora.com/work/ever/)
+- [Orbit](https://stackflora.com/work/orbit/)
+- [Arch Studio](https://stackflora.com/work/arch/)
+- [Pulse](https://stackflora.com/work/pulse/)
+- [Fieldnotes](https://stackflora.com/work/fieldnotes/)
+
+## Machine-readable versions
+
+- Every page is also available as Markdown at <page URL>index.md, or by requesting the page with the header Accept: text/markdown.
+- [Full site text in one file](https://stackflora.com/llms-full.txt)
+- [Sitemap](https://stackflora.com/sitemap.xml)

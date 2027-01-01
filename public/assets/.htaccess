@@ -1,0 +1,4 @@
+# Vite output in /assets has content hashes in the file name -> safe to cache for 1 year
+<IfModule mod_headers.c>
+  Header set Cache-Control "public, max-age=31536000, immutable"
+</IfModule>

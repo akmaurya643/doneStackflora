@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="en-IN">
+
+<head>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { window.dataLayer.push(arguments); }
+    gtag('js', new Date());
+    window.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+  </script>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TQXDCGSP"></script>
+  <meta charset="UTF-8" />
+ 
+  <meta name="google-site-verification" content="KixQQW-sStTlkrTSeVrhrIc1DmiwAwLECWa7m5LbnOw"/>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f6f5f1" />
+  <meta name="description"
+    content="STACKFLORA is a digital growth studio helping ambitious businesses with web design and development, brand strategy, SEO, and performance marketing." />
+  <meta name="robots" content="index,follow,max-image-preview:large" />
+  <link rel="canonical" href="https://stackflora.com/" />
+  <title>STACKFLORA | Digital Growth, Web Design &amp; Development</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" />
+  <meta property="og:title" content="STACKFLORA | Digital Growth, Web Design &amp; Development" />
+  <meta property="og:description"
+    content="Web design and development, brand strategy, SEO, and performance marketing for ambitious businesses." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://stackflora.com/" />
+  <meta property="og:image" content="https://stackflora.com/images/hero-sculpture.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="STACKFLORA | Digital Growth, Web Design &amp; Development" />
+  <meta name="twitter:description" content="Web design and development, brand strategy, SEO, and performance marketing for ambitious businesses." />
+  <meta name="twitter:image" content="https://stackflora.com/images/hero-sculpture.png" />
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-2RXFNQHHVM"></script>
+  <script>
+    gtag('config', 'G-2RXFNQHHVM');
+  </script>
+
+  <!-- AI-assistant referral tracking: sends a GA4 event "ai_referral" with ai_source (chatgpt, claude, perplexity ...) -->
+  <script>
+    (function () {
+      try {
+        var hosts = {
+          'chatgpt.com': 'chatgpt', 'chat.openai.com': 'chatgpt', 'openai.com': 'chatgpt',
+          'claude.ai': 'claude', 'perplexity.ai': 'perplexity', 'www.perplexity.ai': 'perplexity',
+          'gemini.google.com': 'gemini', 'bard.google.com': 'gemini', 'copilot.microsoft.com': 'copilot',
+          'bing.com/chat': 'copilot', 'you.com': 'you', 'phind.com': 'phind', 'poe.com': 'poe',
+          'chat.deepseek.com': 'deepseek', 'deepseek.com': 'deepseek', 'grok.com': 'grok', 'x.ai': 'grok',
+          'meta.ai': 'meta-ai', 'chat.mistral.ai': 'mistral', 'kimi.com': 'kimi', 'kimi.moonshot.cn': 'kimi',
+          'chat.qwen.ai': 'qwen', 'chat.z.ai': 'zai', 'duckduckgo.com/chat': 'duckai', 'search.brave.com/ask': 'brave-leo'
+        };
+        var found = '', how = '';
+        var qs = new URLSearchParams(location.search);
+        var utm = (qs.get('utm_source') || qs.get('source') || '').toLowerCase();
+        for (var k in hosts) { if (utm && utm.indexOf(k.split('.')[0]) === 0) { found = hosts[k]; how = 'utm_source'; break; } }
+        if (!found && document.referrer) {
+          var r = new URL(document.referrer);
+          var hp = r.hostname.replace(/^www\./, '') + r.pathname;
+          for (var h in hosts) { if (hp.indexOf(h) === 0 || r.hostname === h) { found = hosts[h]; how = 'referrer'; break; } }
+        }
+        if (found && !sessionStorage.getItem('ai_ref_sent')) {
+          sessionStorage.setItem('ai_ref_sent', '1');
+          var data = { ai_source: found, ai_detect: how, landing_page: location.pathname };
+          gtag('event', 'ai_referral', data);
+          window.dataLayer.push({ event: 'ai_referral', ai_source: found, ai_detect: how });
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <!-- WebMCP: read-only tools for in-browser AI agents (only runs where the browser supports it) -->
+  <script>
+    (function () {
+      try {
+        if (!navigator.modelContext || !navigator.modelContext.provideContext) return;
+        var info = {
+          name: 'STACKFLORA', location: 'Lucknow, Uttar Pradesh, India',
+          email: 'stackflora3@gmail.com', phone: '+919236301998', site: 'https://stackflora.com/',
+          services: ['Brand strategy and creative design', 'Web design and development', 'Growth marketing']
+        };
+        var out = function (o) { return { content: [{ type: 'text', text: JSON.stringify(o) }] }; };
+        navigator.modelContext.provideContext({
+          tools: [
+            { name: 'get_contact_details', description: 'Get STACKFLORA contact email, phone and location.',
+              inputSchema: { type: 'object', properties: {} }, execute: function () { return out({ email: info.email, phone: info.phone, location: info.location }); } },
+            { name: 'list_services', description: 'List the services STACKFLORA offers, with page links.',
+              inputSchema: { type: 'object', properties: {} },
+              execute: function () { return out({ services: info.services, page: info.site + 'services/' }); } },
+            { name: 'open_contact_page', description: 'Get the URL of the contact page to start a project enquiry.',
+              inputSchema: { type: 'object', properties: {} }, execute: function () { return out({ url: info.site + 'contact/' }); } }
+          ]
+        });
+      } catch (e) {}
+    })();
+  </script>
+
+  <!-- Meta Pixel Code -->
+  <script>
+    window.addEventListener('load', function () { (window.requestIdleCallback || function (cb) { setTimeout(cb, 1500); })(function () {
+    !function (f, b, e, v, n, t, s) {
+      if (f.fbq) return; n = f.fbq = function () {
+        n.callMethod ?
+        n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+      };
+      if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0';
+      n.queue = []; t = b.createElement(e); t.async = !0;
+      t.src = v; s = b.getElementsByTagName(e)[0];
+      s.parentNode.insertBefore(t, s)
+    }(window, document, 'script',
+      'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1780276253233725');
+    fbq('track', 'PageView');
+    }); });
+  </script>
+  <!-- <noscript><img height="1" width="1" alt="" style="display:none"
+      src="https://www.facebook.com/tr?id=1780276253233725&ev=PageView&noscript=1" /></noscript> -->
+  <!-- End Meta Pixel Code -->
+
+
+<!-- ==========================================
+     AVNISH MAURYA + STACKFLORA
+     COMPLETE PERSONAL & COMPANY SCHEMA
+========================================== -->
+<meta name="p:domain_verify" content="4396f22059c62ae57e87bb8de20fc063"/>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+
+    {
+      "@type": "Organization",
+      "@id": "https://stackflora.com/#organization",
+      "name": "STACKFLORA",
+      "alternateName": "StackFlora",
+      "url": "https://stackflora.com/",
+      "foundingDate": "2021",
+      "description": "STACKFLORA is a digital growth studio founded by Avnish Maurya, providing web development, WordPress websites, ecommerce solutions, custom web applications, creative design, SEO and digital marketing services.",
+      "email": "stackflora3@gmail.com",
+      "telephone": "+919236301998",
+
+      "founder": {
+        "@id": "https://stackflora.com/#avnish-maurya"
+      },
+
+      "sameAs": [
+        "https://www.linkedin.com/in/stack-flora-3ab533447/",
+        "https://www.instagram.com/stackflora",
+        "https://www.facebook.com/profile.php?id=61595782927705",
+        "https://www.youtube.com/@StackFlora",
+        "https://x.com/stackflora"
+      ],
+
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "Business Enquiries",
+        "telephone": "+919236301998",
+        "email": "stackflora3@gmail.com",
+        "availableLanguage": [
+          "Hindi",
+          "English"
+        ]
+      },
+
+      "areaServed": {
+        "@type": "AdministrativeArea",
+        "name": "Uttar Pradesh, India"
+      },
+
+      "knowsAbout": [
+        "Website Development",
+        "WordPress Development",
+        "React.js Development",
+        "Ecommerce Development",
+        "MERN Stack Applications",
+        "UI/UX Design",
+        "Graphic Design",
+        "Digital Marketing",
+        "Search Engine Optimization",
+        "Google Ads",
+        "Meta Ads",
+        "Business Growth"
+      ]
+    },
+
+    {
+      "@type": "Person",
+      "@id": "https://stackflora.com/#avnish-maurya",
+      "name": "Avnish Maurya",
+      "givenName": "Avnish",
+      "familyName": "Maurya",
+
+      "url": "https://stackflora.com/",
+
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://i.ibb.co/SXh4Jm1W/anish.jpg"
+      },
+
+      "jobTitle": [
+        "Founder & CEO",
+        "Full Stack Developer",
+        "Digital Marketer",
+        "WordPress Developer",
+        "React Developer",
+        "Web Developer"
+      ],
+
+      "email": "akmaurya643@gmail.com",
+      "telephone": "+919044436324",
+      "description": "Avnish Maurya is the Founder and CEO of STACKFLORA, a Full Stack Developer and Digital Marketer specializing in modern web technologies, React.js, Node.js, JavaScript, Python, Java, PHP, MySQL, MongoDB, WordPress, Shopify, ecommerce development, SEO and online business growth.",
+
+      "worksFor": {
+        "@id": "https://stackflora.com/#organization"
+      },
+
+      "knowsLanguage": [
+        "Hindi",
+        "English"
+      ],
+
+      "knowsAbout": [
+        "Full Stack Development",
+        "Frontend Development",
+        "Backend Development",
+        "React.js",
+        "JavaScript",
+        "Node.js",
+        "Express.js",
+        "Python",
+        "Java",
+        "PHP",
+        "MySQL",
+        "MongoDB",
+        "WordPress",
+        "Shopify",
+        "MERN Stack",
+        "Website Development",
+        "Ecommerce Development",
+        "UI/UX Design",
+        "Digital Marketing",
+        "SEO",
+        "Google Ads",
+        "Meta Ads",
+        "Social Media Marketing",
+        "Business Branding"
+      ],
+
+      "sameAs": [
+        "https://www.linkedin.com/in/stackflora/",
+        "https://www.linkedin.com/in/akmaurya643/",
+        "https://www.instagram.com/viyogi.tech/",
+        "https://www.facebook.com/viyogi.tech"
+      ]
+    },
+
+    {
+      "@type": "WebSite",
+      "@id": "https://stackflora.com/#website",
+      "url": "https://stackflora.com/",
+      "name": "STACKFLORA",
+      "publisher": {
+        "@id": "https://stackflora.com/#organization"
+      },
+      "inLanguage": "en-IN"
+    },
+
+    {
+      "@type": "WebPage",
+      "@id": "https://stackflora.com/#webpage",
+      "url": "https://stackflora.com/",
+      "name": "STACKFLORA | Web Development & Digital Growth",
+      "isPartOf": {
+        "@id": "https://stackflora.com/#website"
+      },
+      "about": [
+        {
+          "@id": "https://stackflora.com/#organization"
+        },
+        {
+          "@id": "https://stackflora.com/#avnish-maurya"
+        }
+      ],
+      "mainEntity": {
+        "@id": "https://stackflora.com/#organization"
+      },
+      "inLanguage": "en-IN"
+    }
+
+  ]
+}
+</script>
+
+
+</head>
+
+<body>
+  <noscript><img height="1" width="1" alt="" style="display:none"
+      src="https://www.facebook.com/tr?id=1780276253233725&ev=PageView&noscript=1" /></noscript>
+  <div id="root">
+    
+  </div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+
+</html>

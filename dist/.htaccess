@@ -1,0 +1,62 @@
+# STACKFLORA — Hostinger / Apache. Uploaded automatically with dist/.
+# Fixes: HTTP->HTTPS, www->apex, trailing slash, real 404 status, HSTS, compression, caching.
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # 1) One hop: force HTTPS + apex host together (no redirect chains)
+  RewriteCond %{HTTPS} !=on [OR]
+  RewriteCond %{HTTP_HOST} ^www\. [NC]
+  RewriteRule ^(.*)$ https://stackflora.com/$1 [L,R=301]
+
+  # 2) Folder URLs always end with a slash (matches sitemap + canonicals)
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteCond %{REQUEST_URI} !/$
+  RewriteRule ^(.*)$ https://stackflora.com/$1/ [L,R=301]
+
+  # 3) /index.html -> /
+  RewriteCond %{THE_REQUEST} \s/+(.*/)?index\.html[\s?] [NC]
+  RewriteRule ^(.*/)?index\.html$ https://stackflora.com/$1 [L,R=301]
+
+  # 4) AI agents asking for Markdown (Accept: text/markdown) get the page's index.md
+  RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
+  RewriteCond %{REQUEST_URI} /$
+  RewriteCond %{DOCUMENT_ROOT}%{REQUEST_URI}index.md -f
+  RewriteRule ^(.*)$ $1index.md [L]
+</IfModule>
+
+# Unknown URLs: real HTTP 404 with the site's own 404 page (not the homepage)
+ErrorDocument 404 /404.html
+
+<IfModule mod_headers.c>
+  Header always set Strict-Transport-Security "max-age=31536000" env=HTTPS
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  # Un-hashed media (images, video, favicon): 30 days. Hashed /assets/ has its own file.
+  <FilesMatch "\.(webp|avif|svg|png|jpe?g|mp4)$">
+    Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
+  <FilesMatch "\.(html|xml|txt)$">
+    Header set Cache-Control "public, max-age=0, must-revalidate"
+  </FilesMatch>
+  # Markdown copies of pages (for AI agents); caches must keep HTML and Markdown apart
+  <FilesMatch "\.md$">
+    Header set Content-Type "text/markdown; charset=utf-8"
+    Header set Cache-Control "public, max-age=0, must-revalidate"
+  </FilesMatch>
+  <FilesMatch "^(index\.html|)$">
+    Header append Vary "Accept"
+  </FilesMatch>
+  # Resource hints for agents (homepage and everywhere else)
+  Header always set Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", </llms-full.txt>; rel=\"alternate\"; type=\"text/plain\"; title=\"Full site text\""
+  # llms.txt / robots / sitemap served as plain text/xml
+  <FilesMatch "^llms(-full)?\.txt$">
+    Header set Content-Type "text/plain; charset=utf-8"
+  </FilesMatch>
+</IfModule>
+
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css text/plain text/xml application/javascript application/json image/svg+xml
+</IfModule>
+

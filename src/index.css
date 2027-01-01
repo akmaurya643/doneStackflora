@@ -1,0 +1,259 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Manrope', Arial, Helvetica, sans-serif;
+  --color-cream: #f6f5f1;
+  --color-ink: #19191b;
+}
+
+:root {
+  font-family: var(--font-sans);
+  color: var(--color-ink);
+  background: var(--color-cream);
+  font-synthesis: none;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-padding-top: 110px;
+}
+body {
+  margin: 0;
+  min-width: 320px;
+  overflow-x: clip;
+}
+::selection {
+  background: #d9c6e8;
+  color: #19191b;
+}
+a,
+button,
+input,
+select,
+textarea {
+  -webkit-tap-highlight-color: transparent;
+}
+button,
+select,
+summary {
+  cursor: pointer;
+}
+button,
+a {
+  touch-action: manipulation;
+}
+button:disabled {
+  cursor: not-allowed;
+}
+/* :focus-visible {
+  outline: 2px solid #9479b0;
+  outline-offset: 5px;
+} */
+button,
+a {
+  -webkit-user-select: none;
+  user-select: none;
+}
+input,
+textarea,
+select {
+  font: inherit;
+}
+svg {
+  flex-shrink: 0;
+}
+section[id] {
+  scroll-margin-top: 110px;
+}
+
+.page-container {
+  width: calc(100% - 128px);
+  max-width: 1440px;
+  margin-inline: auto;
+}
+.section-space {
+  padding-block: 104px;
+}
+.form-input {
+  display: block;
+  width: 100%;
+  min-height: 49px;
+  border: 1px solid #19191b24;
+  border-radius: 8px;
+  background: transparent;
+  padding: 13px 14px;
+  font-size: 12px;
+  line-height: 1.65;
+  color: #19191b;
+  transition:
+    border-color 0.2s,
+    box-shadow 0.2s;
+}
+.form-input::placeholder {
+  color: #19191ba6;
+}
+.form-input:focus {
+  border-color: #9877ac;
+  outline: none;
+  box-shadow: 0 0 0 3px #9877ac15;
+}
+.form-input[aria-invalid='true'] {
+  border-color: #b94b50;
+}
+select.form-input {
+  padding-right: 30px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%2377747a' stroke-width='1.5'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 13px center;
+}
+textarea.form-input {
+  min-height: 125px;
+}
+.scrollbar-none {
+  scrollbar-width: none;
+}
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+
+.hero-line {
+  padding-bottom: 0.035em;
+  margin-bottom: -0.035em;
+}
+.hero-sculpture {
+  animation: sculpture-float 10s ease-in-out infinite;
+}
+.hero-art {
+  transform-origin: center;
+}
+.menu-overlay {
+  animation: menu-in 0.38s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+.menu-closing {
+  animation: menu-out 0.26s ease-in both;
+}
+.menu-link {
+  animation: menu-link-in 0.55s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  animation-delay: var(--link-delay, 0ms);
+}
+.animate-panel-in {
+  animation: panel-in 0.42s ease-out both;
+}
+
+@keyframes sculpture-float {
+  0%,
+  100% {
+    transform: translateY(0) rotate(-3deg);
+  }
+  50% {
+    transform: translateY(-13px) rotate(0deg);
+  }
+}
+@keyframes menu-in {
+  from {
+    opacity: 0;
+    clip-path: inset(0 0 100% 0);
+  }
+  to {
+    opacity: 1;
+    clip-path: inset(0 0 0 0);
+  }
+}
+@keyframes menu-out {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+@keyframes menu-link-in {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes panel-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+@media (min-width: 1600px) {
+  .hero {
+    padding-top: 175px;
+  }
+}
+@media (max-width: 1023px) {
+  .page-container {
+    width: calc(100% - 80px);
+  }
+  .section-space {
+    padding-block: 85px;
+  }
+}
+@media (max-width: 767px) {
+  .page-container {
+    width: calc(100% - 40px);
+  }
+  .section-space {
+    padding-block: 72px;
+  }
+  .hero h1 {
+    font-size: clamp(46px, 9.5vw, 72px);
+  }
+  .hero-art {
+    width: 62%;
+    top: 15px;
+    right: -18%;
+    opacity: 0.75;
+  }
+  .hero-fade {
+    gap: 22px;
+  }
+  .hero-project-button {
+    min-height: 48px;
+  }
+  .form-input {
+    font-size: 16px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+
+/*  */
